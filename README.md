@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi, I'm Sahil👋
+*Computer Engineering Student | Aspiring Java Backend Developer*
+>Passionate about software development, problem-solving, and building practical applications. Currently strengthening my Java development skills and exploring backend technologies.
 
 <!--
 **BuiltBySahil/BuiltBySahil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
